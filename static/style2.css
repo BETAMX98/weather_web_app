@@ -1,0 +1,117 @@
+body {
+    font-family: sans-serif;
+    background-color: #f2f2f2;
+    direction: rtl;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 30px;
+    background-image: url("/static/lake-mendota-sunset-3840x2160-12249.jpg");
+    position: fixed; 
+    background-size: cover;    /* کل صفحه رو بپوشونه */
+    background-repeat: no-repeat; /* تکرار نشه */
+    background-position: center;
+    height: 950px;
+    width: 100%;
+
+}
+
+.weather-card {
+    background-color: #444;
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    width: 200px;
+    margin: 0 auto 20px;
+}
+
+.icon {
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.temp {
+    font-size: 24px;
+}
+
+.realfeel {
+    font-size: 14px;
+    color: #ccc;
+}
+
+.search-form {
+    margin-bottom: 30px;
+}
+
+.search-form input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.search-form button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.weather-conditions {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    width: 1600px;
+    margin: 0 auto 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 90px;
+    align-content: center;
+}
+
+.weather-conditions p {
+    margin: 10px 0;
+    font-size: 16px;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.change-btn {
+    padding: 8px 16px;
+    background-color: #666;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.humidity {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.grid-item {
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
